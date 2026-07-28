@@ -1,0 +1,82 @@
+========================================
+  راهنمای Push به GitHub
+========================================
+
+Username شما: hssn3
+Token شما: [از Railway Variables تنظیم کنید]
+
+========================================
+  مرحله 1: ساخت Repository
+========================================
+
+1. به این لینک بروید:
+   https://github.com/new
+
+2. Repository name: railway-windows-desktop
+
+3. Description: Windows Desktop with Kiro and Chrome on Railway
+
+4. Public یا Private انتخاب کنید
+
+5. دکمه "Create repository" را کلیک کنید
+
+========================================
+  مرحله 2: Push کردن کد
+========================================
+
+در همین پوشه این دستورات را اجرا کنید:
+
+git push -u origin main
+
+(Remote قبلاً تنظیم شد!)
+
+========================================
+  مرحله 3: دیپلوی روی Railway
+========================================
+
+1. به https://railway.app بروید
+
+2. با GitHub وارد شوید
+
+3. New Project → Deploy from GitHub repo
+
+4. railway-windows-desktop را انتخاب کنید
+
+5. منتظر build بمانید (5-10 دقیقه)
+
+========================================
+  مرحله 4: تنظیم Variables در Railway
+========================================
+
+در بخش Variables این متغیرها را اضافه کنید:
+
+VNC_PASSWORD=railway123
+
+GITHUB_TOKEN=YOUR_GITHUB_TOKEN_HERE
+
+GITHUB_REPO=hssn3/railway-windows-desktop
+
+GIT_EMAIL=your@email.com
+
+GIT_NAME=Your Name
+
+========================================
+  مرحله 5: فعال‌سازی Domain
+========================================
+
+Settings → Networking → Generate Domain
+
+URL شما: https://your-app.railway.app
+
+========================================
+  دسترسی به سیستم:
+========================================
+
+دسکتاپ:     https://your-app.railway.app/vnc.html
+پنل Backup:  https://your-app.railway.app:8080
+
+رمز عبور VNC: railway123
+
+========================================
+  تمام!
+========================================
